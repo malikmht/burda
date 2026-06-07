@@ -4,7 +4,7 @@ import 'package:easy_splash_screen/easy_splash_screen.dart';
 import 'package:flutter/material.dart';
 
 class SplashScreen extends StatefulWidget {
-  const SplashScreen({Key? key}) : super(key: key);
+  const SplashScreen({super.key});
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
@@ -15,9 +15,9 @@ class _SplashScreenState extends State<SplashScreen> {
   Widget build(BuildContext context) {
     return EasySplashScreen(
       logo: Image.asset(
-          'assets/images/splash.png'),
+          'assets/images/splash.jpg'),
       logoWidth: 200,
-      title: Text(
+      title: const Text(
         "Burda Apps",
         style: TextStyle(
           fontSize: 38,
@@ -26,8 +26,8 @@ class _SplashScreenState extends State<SplashScreen> {
       ),
       backgroundColor: Colors.grey.shade400,
       showLoader: true,
-      loadingText: Text("ِ  فَمَبْلَغُ الْعِلْمِ فِيهِ اَنَّهُ بَشَرٌ   وَاَنَّهُ خَيْرُ خَلْقِ اللهِ كُلِّهِم "),
-      navigator: HomeScreen(),
+      loadingText: const Text("ِ  فَمَبْلَغُ الْعِلْمِ فِيهِ اَنَّهُ بَشَرٌ   وَاَنَّهُ خَيْرُ خَلْقِ اللهِ كُلِّهِم "),
+      navigator: const HomeScreen(),
       durationInSeconds: 5,
     );
    /* return Scaffold(

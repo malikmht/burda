@@ -51,7 +51,7 @@ class _HomeScreenState extends State<HomeScreen> {
         drawer: const DrawerNavigation(),
         appBar: AppBar(
           title: const Text('Burda'),
-          backgroundColor: Colors.tealAccent,
+          backgroundColor: const Color.fromARGB(255, 130, 110, 127),
         ),
         body: ListView.builder(
             itemCount: _fassilList.length,

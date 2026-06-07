@@ -228,7 +228,7 @@ class _BaidsByFassoulState extends State<BaidsByFassoul> {
                 )
               ],
             ),
-            backgroundColor: Colors.tealAccent,
+            backgroundColor: const Color.fromARGB(255, 226, 223, 225),
           ),
           body: GestureDetector(
             onHorizontalDragEnd: (details) async {
@@ -270,7 +270,7 @@ class _BaidsByFassoulState extends State<BaidsByFassoul> {
                     if (_baidList[index].couplet! % 2 == 0) {
                       color = Colors.white70;
                     } else {
-                      color = Colors.lime;
+                      color = const Color.fromARGB(255, 193, 229, 236);
                     }
                     if (_audioList.isNotEmpty && audioplayed) {
                       if ((_audioList[index].index!) == ind) {
